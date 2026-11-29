@@ -3,6 +3,7 @@ import { BlurView } from 'expo-blur';
 import { Redirect, router, useFocusEffect } from 'expo-router';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Animated, Easing, Pressable, StyleSheet, useWindowDimensions, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useShallow } from 'zustand/react/shallow';
 
 import {
@@ -15,6 +16,10 @@ import {
   Screen,
   Tabs,
   HeaderRow,
+  BeginOverlay,
+  BEGIN_TRANSITION_MS,
+  setupScreenMotion,
+  type BeginTransition,
 } from '@/components';
 import {
   MusicList,
@@ -27,6 +32,7 @@ import { MUSIC, THEMES, VOICES } from '@/content/manifest';
 import { levelForXp, xpToReachLevel } from '@/domain/progress';
 import { tap } from '@/feedback';
 import { useReduceMotion } from '@/hooks/useReduceMotion';
+import { useBeginTransitions } from '@/state/beginTransitions';
 import { useActiveProfile } from '@/state/profiles';
 import { useProfileProgress } from '@/state/progress';
 import { useOwned } from '@/state/purchases';
@@ -86,6 +92,12 @@ export default function HomeScreen() {
   const [leaving] = useState(() => new Animated.Value(0));
   const isLeaving = useRef(false);
 
+  // Which Begin animation plays, and where the Begin button sits (its centre).
+  const [transition, setTransition] = useState<BeginTransition>('breath');
+  const { width, height } = useWindowDimensions();
+  const insets = useSafeAreaInsets();
+  const beginOrigin = { x: width / 2, y: height - insets.bottom - 56 };
+
   const begin = () => {
     if (isLeaving.current) return;
     isLeaving.current = true;
@@ -94,14 +106,15 @@ export default function HomeScreen() {
       router.push('/session');
       return;
     }
+    // First five Begins: each animation once; after that random, never twice in a row.
+    if (profile) setTransition(useBeginTransitions.getState().pick(profile.id));
     Animated.timing(leaving, {
       toValue: 1,
-      duration: 650,
-      easing: Easing.inOut(Easing.cubic),
+      duration: BEGIN_TRANSITION_MS,
+      easing: Easing.linear,
       useNativeDriver: true,
     }).start(() => router.push('/session'));
   };
-  const { width, height } = useWindowDimensions();
   const profile = useActiveProfile();
   const owned = useOwned();
   const progress = useProfileProgress(profile?.id);
@@ -185,15 +198,7 @@ export default function HomeScreen() {
     <View style={styles.root}>
       <Animated.View
         testID="setup-screen"
-        style={[
-          styles.root,
-          {
-            opacity: leaving.interpolate({ inputRange: [0, 1], outputRange: [1, 0] }),
-            transform: [
-              { scale: leaving.interpolate({ inputRange: [0, 1], outputRange: [1, 1.15] }) },
-            ],
-          },
-        ]}
+        style={[styles.root, setupScreenMotion(transition, leaving, beginOrigin)]}
       >
         <Screen
           scroll={!isDial}
@@ -376,10 +381,26 @@ export default function HomeScreen() {
       <Animated.View
         testID="begin-blur"
         pointerEvents="none"
-        style={[StyleSheet.absoluteFill, { opacity: leaving }]}
+        style={[
+          StyleSheet.absoluteFill,
+          {
+            opacity: leaving.interpolate({
+              inputRange: [0, 0.6],
+              outputRange: [0, 1],
+              extrapolate: 'clamp',
+            }),
+          },
+        ]}
       >
         <BlurView intensity={70} tint={backdrop.glass} style={StyleSheet.absoluteFill} />
       </Animated.View>
+      <BeginOverlay
+        kind={transition}
+        progress={leaving}
+        origin={beginOrigin}
+        width={width}
+        height={height}
+      />
     </View>
   );
 }

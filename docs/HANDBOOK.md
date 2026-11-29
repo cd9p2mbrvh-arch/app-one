@@ -227,7 +227,10 @@ prepare the list.
 
 ## 5. How a session works
 
-- **Begin** zooms into the blur and the session starts: music fades in, and after
+- **Begin** plays one of five short animations (breath of light, gathering orb,
+  drift into the scene, ripple of light, glass curtain), then the session starts.
+  Each profile sees all five in its first five sessions, then they come at random
+  (never the same twice in a row; just a fade with Reduce Motion). The session: music fades in, and after
   a few seconds the narrator reads the first affirmation.
 - Affirmations come in **random order without repeats**, with **10–20 seconds of
   quiet** after each one. In very long sessions, recently heard lines are kept to
@@ -436,3 +439,4 @@ testing before review.
 | 2026-11-26 | Time wheel cleaned up: only 5, 10 … 30 shown, evenly spaced like a clock face, with a soft band marking the 5–30 range (a short try with the numbers squeezed round the whole wheel was dropped).                                                                                       |
 | 2026-11-26 | Time wheel: tapping a number spins the wheel smoothly to it instead of jumping (instant with VoiceOver or Reduce Motion).                                                                                                                                                               |
 | 2026-11-27 | Play a past session again: ▶ on each history row, a details panel when you tap a session, and Play again on the completion screen.                                                                                                                                                      |
+| 2026-11-29 | Five Begin animations, picked at random per profile (all five in the first five sessions, then never the same twice in a row).                                                                                                                                                          |

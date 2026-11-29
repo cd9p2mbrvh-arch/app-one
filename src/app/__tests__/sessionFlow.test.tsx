@@ -3,6 +3,7 @@ import { createAudioPlayer, setAudioModeAsync } from 'expo-audio';
 import * as Speech from 'expo-speech';
 import { AppState } from 'react-native';
 
+import { useBeginTransitions } from '@/state/beginTransitions';
 import { useProfiles } from '@/state/profiles';
 import { progressOf, useProgress } from '@/state/progress';
 import { useSessionSetup } from '@/state/sessionSetup';
@@ -10,6 +11,10 @@ import { themeWrapper } from '@/test/render';
 import { appRoutes } from '@/test/routes';
 
 const MIN = 60000;
+
+// These tests simulate whole sessions (up to 20 minutes of fake time), which can
+// take a few seconds when the whole suite runs in parallel.
+jest.setTimeout(15000);
 
 /**
  * The session's players: the music player, and the narration sprite players
@@ -64,6 +69,14 @@ afterEach(async () => {
 });
 
 describe('A meditation session', () => {
+  it('plays one of the Begin animations and remembers it for this profile', async () => {
+    await act(() => useBeginTransitions.setState({ byProfile: {} }));
+    await startSession(5);
+    const record = useBeginTransitions.getState().byProfile.p1;
+    expect(record.seen).toHaveLength(1);
+    expect(record.last).toBe(record.seen[0]);
+  });
+
   it('counts down, speaks affirmations and shows them as subtitles', async () => {
     await startSession(3);
     expect(screen.getByTestId('time-left')).toHaveTextContent('03:00');
