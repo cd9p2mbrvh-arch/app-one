@@ -1,5 +1,4 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
-import { BlurView } from 'expo-blur';
 import { Redirect, router, useFocusEffect } from 'expo-router';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Animated, Easing, Pressable, StyleSheet, useWindowDimensions, View } from 'react-native';
@@ -85,7 +84,7 @@ const STEP_TITLES: Record<SetupStep, string> = {
 
 /** Main screen: pick theme, voice, music and duration on rotating wheels. */
 export default function HomeScreen() {
-  const { colors, backdrop } = useTheme();
+  const { colors } = useTheme();
   const glass = useGlass();
   const reduceMotion = useReduceMotion();
   // 0 = screen shown, 1 = zoomed in and faded into the blur (leaving for the session).
@@ -98,6 +97,13 @@ export default function HomeScreen() {
   const insets = useSafeAreaInsets();
   const beginOrigin = { x: width / 2, y: height - insets.bottom - 56 };
 
+  // The next Begin animation is chosen when the screen comes into view, so
+  // nothing has to be worked out or re-drawn at the moment of the tap.
+  const nextKind = useRef<BeginTransition>('breath');
+  // While leaving, the setup screen is drawn once as a picture and only that
+  // picture fades and moves: much lighter for the phone than redrawing it all.
+  const [frozen, setFrozen] = useState(false);
+
   const begin = () => {
     if (isLeaving.current) return;
     isLeaving.current = true;
@@ -106,16 +112,25 @@ export default function HomeScreen() {
       router.push('/session');
       return;
     }
-    // First five Begins: each animation once; after that random, never twice in a row.
-    if (profile) setTransition(useBeginTransitions.getState().pick(profile.id));
-    Animated.timing(leaving, {
-      toValue: 1,
-      duration: BEGIN_TRANSITION_MS,
-      easing: Easing.linear,
-      useNativeDriver: true,
-    }).start(() => router.push('/session'));
+    const kind = nextKind.current;
+    setTransition(kind);
+    setFrozen(true);
+    // Start on the next frame, once the frozen picture is ready.
+    requestAnimationFrame(() =>
+      Animated.timing(leaving, {
+        toValue: 1,
+        duration: BEGIN_TRANSITION_MS,
+        easing: Easing.linear,
+        useNativeDriver: true,
+      }).start(() => {
+        // First five Begins: each animation once; then random, never twice in a row.
+        if (profile) useBeginTransitions.getState().record(profile.id, kind);
+        router.push('/session');
+      }),
+    );
   };
   const profile = useActiveProfile();
+  const profileId = profile?.id;
   const owned = useOwned();
   const progress = useProfileProgress(profile?.id);
   const selection: SetupSelection = useSessionSetup(
@@ -137,12 +152,18 @@ export default function HomeScreen() {
     useCallback(() => {
       leaving.setValue(0);
       isLeaving.current = false;
+      setFrozen(false);
+      if (profileId) {
+        const kind = useBeginTransitions.getState().peek(profileId);
+        nextKind.current = kind;
+        setTransition(kind);
+      }
       const pending = useSessionSetup.getState().takePending();
       if (pending === 'begin') beginRef.current();
       else if (pending) {
         setActive(pending);
       }
-    }, [leaving]),
+    }, [leaving, profileId]),
   );
 
   /** Switches tab with a slide from the direction of travel and a haptic. */
@@ -198,6 +219,8 @@ export default function HomeScreen() {
     <View style={styles.root}>
       <Animated.View
         testID="setup-screen"
+        shouldRasterizeIOS={frozen}
+        renderToHardwareTextureAndroid={frozen}
         style={[styles.root, setupScreenMotion(transition, leaving, beginOrigin)]}
       >
         <Screen
@@ -377,22 +400,6 @@ export default function HomeScreen() {
             ) : null}
           </Animated.View>
         </Screen>
-      </Animated.View>
-      <Animated.View
-        testID="begin-blur"
-        pointerEvents="none"
-        style={[
-          StyleSheet.absoluteFill,
-          {
-            opacity: leaving.interpolate({
-              inputRange: [0, 0.6],
-              outputRange: [0, 1],
-              extrapolate: 'clamp',
-            }),
-          },
-        ]}
-      >
-        <BlurView intensity={70} tint={backdrop.glass} style={StyleSheet.absoluteFill} />
       </Animated.View>
       <BeginOverlay
         kind={transition}

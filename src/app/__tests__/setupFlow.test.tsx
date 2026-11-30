@@ -254,7 +254,6 @@ describe('Main screen', () => {
     await act(() => jest.advanceTimersByTime(500));
     expect(screen).toHavePathname('/home');
     expect(screen.getByTestId('setup-screen')).toHaveStyle({ opacity: 1 });
-    expect(screen.getByTestId('begin-blur')).toHaveStyle({ opacity: 0 });
     expect(screen.getByRole('button', { name: /^(Next|Begin)$/ })).toBeEnabled();
   });
 

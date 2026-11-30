@@ -1,4 +1,3 @@
-import { BlurView } from 'expo-blur';
 import { useId } from 'react';
 import { Animated, StyleSheet, View } from 'react-native';
 import Svg, { Circle, Defs, RadialGradient, Stop } from 'react-native-svg';
@@ -26,6 +25,9 @@ const LIGHT: Record<TimeOfDay, { x: number; y: number; color: string }> = {
   noon: { x: 0.5, y: 0.34, color: '#FFD08A' },
   night: { x: 0.72, y: 0.15, color: '#DDE6F7' },
 };
+
+/** Glows are drawn this small and scaled up on the GPU. */
+const GLOW = 128;
 
 const range = (p: Animated.Value, input: number[], output: number[]) =>
   p.interpolate({ inputRange: input, outputRange: output, extrapolate: 'clamp' });
@@ -84,25 +86,27 @@ export function BeginOverlay({ kind, progress: p, origin, width, height }: Props
 
   if (kind === 'breath') {
     // A soft breath of light grows from the button, then settles into the middle.
-    const end = 170 / reach;
+    // The glow is drawn small and stretched by the GPU: a soft glow looks the same,
+    // and the phone never has to repaint a screen-sized image.
+    const k = reach / GLOW;
     return (
       <View pointerEvents="none" style={StyleSheet.absoluteFill} testID="begin-overlay">
         <Animated.View
           style={{
             position: 'absolute',
-            left: origin.x - reach / 2,
-            top: origin.y - reach / 2,
-            width: reach,
-            height: reach,
+            left: origin.x - GLOW / 2,
+            top: origin.y - GLOW / 2,
+            width: GLOW,
+            height: GLOW,
             opacity: range(p, [0, 0.12, 0.6, 1], [0, 0.75, 0.75, 0]),
             transform: [
               { translateX: range(p, [0.35, 1], [0, centre.x - origin.x]) },
               { translateY: range(p, [0.35, 1], [0, centre.y - origin.y]) },
-              { scale: range(p, [0, 0.55, 1], [0.02, 1, end]) },
+              { scale: range(p, [0, 0.55, 1], [0.02 * k, k, 170 / GLOW]) },
             ],
           }}
         >
-          <Glow size={reach} color="#FFFFFF" core={0.9} />
+          <Glow size={GLOW} color="#FFFFFF" core={0.9} />
         </Animated.View>
       </View>
     );
@@ -137,21 +141,21 @@ export function BeginOverlay({ kind, progress: p, origin, width, height }: Props
   if (kind === 'scene') {
     // The screen melts away and you drift towards the sun (or the moon).
     const light = LIGHT[period];
-    const size = Math.max(width, height);
+    const k = Math.max(width, height) / GLOW;
     return (
       <View pointerEvents="none" style={StyleSheet.absoluteFill} testID="begin-overlay">
         <Animated.View
           style={{
             position: 'absolute',
-            left: light.x * width - size / 2,
-            top: light.y * height - size / 2,
-            width: size,
-            height: size,
+            left: light.x * width - GLOW / 2,
+            top: light.y * height - GLOW / 2,
+            width: GLOW,
+            height: GLOW,
             opacity: range(p, [0, 0.3, 1], [0, 0.85, 0.55]),
-            transform: [{ scale: range(p, [0, 1], [0.25, 3.2]) }],
+            transform: [{ scale: range(p, [0, 1], [0.25 * k, 3.2 * k]) }],
           }}
         >
-          <Glow size={size} color={light.color} />
+          <Glow size={GLOW} color={light.color} />
         </Animated.View>
       </View>
     );
@@ -183,7 +187,6 @@ export function BeginOverlay({ kind, progress: p, origin, width, height }: Props
               borderRadius: reach / 2,
               borderWidth: 3,
               borderColor: withAlpha('#FFFFFF', 0.9),
-              backgroundColor: withAlpha('#FFFFFF', 0.08),
               opacity: range(p, [delay, delay + 0.05, delay + 0.65], [0, 1, 0]),
               transform: [{ scale: range(p, [delay, delay + 0.65], [0.02, 1]) }],
             }}
@@ -211,11 +214,11 @@ export function BeginOverlay({ kind, progress: p, origin, width, height }: Props
           transform: [{ translateY: range(p, [0, 0.65], [height, 0]) }],
         }}
       >
-        <BlurView intensity={60} tint={backdrop.glass} style={StyleSheet.absoluteFill} />
+        {/* A frosted look without a live blur: a moving blur is very costly to draw. */}
         <View
           style={[
             StyleSheet.absoluteFill,
-            { backgroundColor: withAlpha(backdrop.gradient[1], 0.4) },
+            { backgroundColor: withAlpha(backdrop.gradient[1], 0.92) },
           ]}
         />
       </Animated.View>

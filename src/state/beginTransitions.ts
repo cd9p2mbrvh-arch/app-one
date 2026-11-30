@@ -16,6 +16,10 @@ type Store = {
   byProfile: { [profileId: string]: Record };
   /** Picks the transition for this profile's next Begin and remembers it. */
   pick: (profileId: string) => BeginTransition;
+  /** Chooses the next transition without saving it (decided ahead of the tap). */
+  peek: (profileId: string) => BeginTransition;
+  /** Remembers that this transition was shown. */
+  record: (profileId: string, shown: BeginTransition) => void;
 };
 
 const isTransition = (v: unknown): v is BeginTransition =>
@@ -27,11 +31,18 @@ export const useBeginTransitions = create<Store>()(
     (set, get) => ({
       byProfile: {},
       pick: (profileId) => {
-        const before = get().byProfile[profileId] ?? { seen: [], last: null };
-        const next = nextTransition(before.seen, before.last);
-        const seen = before.seen.includes(next) ? before.seen : [...before.seen, next];
-        set({ byProfile: { ...get().byProfile, [profileId]: { seen, last: next } } });
+        const next = get().peek(profileId);
+        get().record(profileId, next);
         return next;
+      },
+      peek: (profileId) => {
+        const before = get().byProfile[profileId] ?? { seen: [], last: null };
+        return nextTransition(before.seen, before.last);
+      },
+      record: (profileId, shown) => {
+        const before = get().byProfile[profileId] ?? { seen: [], last: null };
+        const seen = before.seen.includes(shown) ? before.seen : [...before.seen, shown];
+        set({ byProfile: { ...get().byProfile, [profileId]: { seen, last: shown } } });
       },
     }),
     {
