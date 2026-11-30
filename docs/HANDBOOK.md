@@ -71,8 +71,11 @@ Placeholders are already in place, so real content simply replaces them.
 
 Give Claude:
 
-- **Name** (e.g. "Confidence") and an idea for its **icon** and **colour** (a light
-  colour for its glossy icon tile; Claude can suggest one).
+- **Name** (e.g. "Confidence"), an idea for its **icon**, a **colour** (a calm mid-tone
+  for its part of the theme wheel; Claude can suggest one) and a **short line** shown
+  under its name (e.g. "Find your inner strength").
+- The wheel shares its circle between all themes, so a fifth theme makes every
+  slice a little smaller.
 - **100 shared lines** — read by every narrator.
 - **30 extra lines per narrator** (if you want narrator-specific lines).
 - Later: the **recordings** of those lines for each narrator (see 4.5).
@@ -314,7 +317,7 @@ You will need:
 - **App name**, **icon** (1024 × 1024 px), **screenshots**, a short and long
   **description**, a **privacy policy** web page (simple: the app collects no
   data), and a **support** e-mail.
-- A **"not medical advice"** note for the Health theme.
+- The "not medical advice" health notice in About.
 
 Claude builds the store versions in the cloud (EAS Build), so no Mac is needed,
 and can submit them (EAS Submit). Apple first sends builds to **TestFlight** for
@@ -361,7 +364,7 @@ testing before review.
 
 - [x] About screen (the "i" button next to your name): restore purchases, health notice, privacy policy, support, version.
 - [x] Privacy policy text (in the app and in `docs/PRIVACY_POLICY.md`; `npm run legal:export` refreshes the web copy).
-- [x] Health theme note ("not medical advice").
+- [x] Health notice ("not medical advice") in About (the Health theme was retired).
 - [ ] Real in-app purchases (Apple / Google) with local prices, instead of the demo.
 - [ ] Final name, bundle IDs, icon, splash, "no encryption" flag, build mode for store builds.
 - [ ] iPhone only or iPhone + iPad (decide before the first release — iPad support cannot be removed later).
@@ -440,3 +443,4 @@ testing before review.
 | 2026-11-26 | Time wheel: tapping a number spins the wheel smoothly to it instead of jumping (instant with VoiceOver or Reduce Motion).                                                                                                                                                               |
 | 2026-11-27 | Play a past session again: ▶ on each history row, a details panel when you tap a session, and Play again on the completion screen.                                                                                                                                                      |
 | 2026-11-29 | Five Begin animations, picked at random per profile (all five in the first five sessions, then never the same twice in a row).                                                                                                                                                          |
+| 2026-11-30 | Themes are now Abundance · Strength · Peace · Gratitude, chosen on a colour wheel (design A5); new placeholder lines and audio for Strength. Begin animations made smoother (lighter to draw).                                                                                          |

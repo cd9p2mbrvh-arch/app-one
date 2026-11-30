@@ -25,7 +25,7 @@ import {
   MusicListClassic,
   NarratorSelect,
   ThemeFixedChoice,
-  ThemeGrid,
+  ThemeWheel,
 } from '@/components/setup';
 import { MUSIC, THEMES, VOICES } from '@/content/manifest';
 import { levelForXp, xpToReachLevel } from '@/domain/progress';
@@ -317,23 +317,15 @@ export default function HomeScreen() {
               {STEP_TITLES[active]}
             </AppText>
 
-            {active === 'theme' && selection.theme === 'health' ? (
-              <AppText
-                variant="caption"
-                color={colors.textMuted}
-                style={styles.hint}
-                testID="health-theme-note"
-              >
-                For relaxation and wellbeing, not medical advice. Talk to a doctor about health
-                concerns.
-              </AppText>
-            ) : null}
             {active === 'theme' ? (
-              <ThemeGrid
-                themes={THEMES}
-                selectedId={selection.theme}
-                onSelect={(id) => choose('theme', id)}
-              />
+              <View style={styles.wheelArea}>
+                <ThemeWheel
+                  themes={THEMES}
+                  selectedId={selection.theme}
+                  onSelect={(id) => choose('theme', id)}
+                  size={dialSize}
+                />
+              </View>
             ) : null}
 
             {active === 'voice' && isStepFixed(selection, 'voice') ? (
@@ -440,6 +432,7 @@ function BackgroundPreviewButton() {
 }
 
 const styles = StyleSheet.create({
+  wheelArea: { alignItems: 'center', paddingTop: spacing.sm },
   root: { flex: 1 },
   header: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
   profile: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: spacing.sm },

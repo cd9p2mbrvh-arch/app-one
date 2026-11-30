@@ -1,0 +1,1507 @@
+{
+  "placeholder": true,
+  "theme": "strength",
+  "language": "en",
+  "shared": [
+    {
+      "id": "s001",
+      "text": "I am strong and steady."
+    },
+    {
+      "id": "s002",
+      "text": "I am braver than I think."
+    },
+    {
+      "id": "s003",
+      "text": "I am able to face this day."
+    },
+    {
+      "id": "s004",
+      "text": "I am grounded and sure."
+    },
+    {
+      "id": "s005",
+      "text": "I am calm under pressure."
+    },
+    {
+      "id": "s006",
+      "text": "I am capable of hard things."
+    },
+    {
+      "id": "s007",
+      "text": "I am resilient."
+    },
+    {
+      "id": "s008",
+      "text": "I am rooted like an old tree."
+    },
+    {
+      "id": "s009",
+      "text": "I am ready for what comes."
+    },
+    {
+      "id": "s010",
+      "text": "I am enough, exactly as I am."
+    },
+    {
+      "id": "s011",
+      "text": "Deep inside I am strong and steady."
+    },
+    {
+      "id": "s012",
+      "text": "Deep inside I am braver than I think."
+    },
+    {
+      "id": "s013",
+      "text": "Deep inside I am able to face this day."
+    },
+    {
+      "id": "s014",
+      "text": "Deep inside I am grounded and sure."
+    },
+    {
+      "id": "s015",
+      "text": "Deep inside I am calm under pressure."
+    },
+    {
+      "id": "s016",
+      "text": "Deep inside I am capable of hard things."
+    },
+    {
+      "id": "s017",
+      "text": "Deep inside I am resilient."
+    },
+    {
+      "id": "s018",
+      "text": "Deep inside I am rooted like an old tree."
+    },
+    {
+      "id": "s019",
+      "text": "Deep inside I am ready for what comes."
+    },
+    {
+      "id": "s020",
+      "text": "Deep inside I am enough, exactly as I am."
+    },
+    {
+      "id": "s021",
+      "text": "Today I stand strong and steady."
+    },
+    {
+      "id": "s022",
+      "text": "Today I stand braver than I think."
+    },
+    {
+      "id": "s023",
+      "text": "Today I stand able to face this day."
+    },
+    {
+      "id": "s024",
+      "text": "Today I stand grounded and sure."
+    },
+    {
+      "id": "s025",
+      "text": "Today I stand calm under pressure."
+    },
+    {
+      "id": "s026",
+      "text": "Today I stand capable of hard things."
+    },
+    {
+      "id": "s027",
+      "text": "Today I stand resilient."
+    },
+    {
+      "id": "s028",
+      "text": "Today I stand rooted like an old tree."
+    },
+    {
+      "id": "s029",
+      "text": "Today I stand ready for what comes."
+    },
+    {
+      "id": "s030",
+      "text": "Today I stand enough, exactly as I am."
+    },
+    {
+      "id": "s031",
+      "text": "I am becoming strong and steady."
+    },
+    {
+      "id": "s032",
+      "text": "I am becoming braver than I think."
+    },
+    {
+      "id": "s033",
+      "text": "I am becoming able to face this day."
+    },
+    {
+      "id": "s034",
+      "text": "I am becoming grounded and sure."
+    },
+    {
+      "id": "s035",
+      "text": "I am becoming calm under pressure."
+    },
+    {
+      "id": "s036",
+      "text": "I am becoming capable of hard things."
+    },
+    {
+      "id": "s037",
+      "text": "I am becoming resilient."
+    },
+    {
+      "id": "s038",
+      "text": "I am becoming rooted like an old tree."
+    },
+    {
+      "id": "s039",
+      "text": "I am becoming ready for what comes."
+    },
+    {
+      "id": "s040",
+      "text": "I am becoming enough, exactly as I am."
+    },
+    {
+      "id": "s041",
+      "text": "Day by day I grow strong and steady."
+    },
+    {
+      "id": "s042",
+      "text": "Day by day I grow braver than I think."
+    },
+    {
+      "id": "s043",
+      "text": "Day by day I grow able to face this day."
+    },
+    {
+      "id": "s044",
+      "text": "Day by day I grow grounded and sure."
+    },
+    {
+      "id": "s045",
+      "text": "Day by day I grow calm under pressure."
+    },
+    {
+      "id": "s046",
+      "text": "Day by day I grow capable of hard things."
+    },
+    {
+      "id": "s047",
+      "text": "Day by day I grow resilient."
+    },
+    {
+      "id": "s048",
+      "text": "Day by day I grow rooted like an old tree."
+    },
+    {
+      "id": "s049",
+      "text": "Day by day I grow ready for what comes."
+    },
+    {
+      "id": "s050",
+      "text": "Day by day I grow enough, exactly as I am."
+    },
+    {
+      "id": "s051",
+      "text": "With each breath I feel strong and steady."
+    },
+    {
+      "id": "s052",
+      "text": "With each breath I feel braver than I think."
+    },
+    {
+      "id": "s053",
+      "text": "With each breath I feel able to face this day."
+    },
+    {
+      "id": "s054",
+      "text": "With each breath I feel grounded and sure."
+    },
+    {
+      "id": "s055",
+      "text": "With each breath I feel calm under pressure."
+    },
+    {
+      "id": "s056",
+      "text": "With each breath I feel capable of hard things."
+    },
+    {
+      "id": "s057",
+      "text": "With each breath I feel resilient."
+    },
+    {
+      "id": "s058",
+      "text": "With each breath I feel rooted like an old tree."
+    },
+    {
+      "id": "s059",
+      "text": "With each breath I feel ready for what comes."
+    },
+    {
+      "id": "s060",
+      "text": "With each breath I feel enough, exactly as I am."
+    },
+    {
+      "id": "s061",
+      "text": "I know I am strong and steady."
+    },
+    {
+      "id": "s062",
+      "text": "I know I am braver than I think."
+    },
+    {
+      "id": "s063",
+      "text": "I know I am able to face this day."
+    },
+    {
+      "id": "s064",
+      "text": "I know I am grounded and sure."
+    },
+    {
+      "id": "s065",
+      "text": "I know I am calm under pressure."
+    },
+    {
+      "id": "s066",
+      "text": "I know I am capable of hard things."
+    },
+    {
+      "id": "s067",
+      "text": "I know I am resilient."
+    },
+    {
+      "id": "s068",
+      "text": "I know I am rooted like an old tree."
+    },
+    {
+      "id": "s069",
+      "text": "I know I am ready for what comes."
+    },
+    {
+      "id": "s070",
+      "text": "I know I am enough, exactly as I am."
+    },
+    {
+      "id": "s071",
+      "text": "I choose to be strong and steady."
+    },
+    {
+      "id": "s072",
+      "text": "I choose to be braver than I think."
+    },
+    {
+      "id": "s073",
+      "text": "I choose to be able to face this day."
+    },
+    {
+      "id": "s074",
+      "text": "I choose to be grounded and sure."
+    },
+    {
+      "id": "s075",
+      "text": "I choose to be calm under pressure."
+    },
+    {
+      "id": "s076",
+      "text": "I choose to be capable of hard things."
+    },
+    {
+      "id": "s077",
+      "text": "I choose to be resilient."
+    },
+    {
+      "id": "s078",
+      "text": "I choose to be rooted like an old tree."
+    },
+    {
+      "id": "s079",
+      "text": "I choose to be ready for what comes."
+    },
+    {
+      "id": "s080",
+      "text": "I choose to be enough, exactly as I am."
+    },
+    {
+      "id": "s081",
+      "text": "I can be strong and steady."
+    },
+    {
+      "id": "s082",
+      "text": "I can be braver than I think."
+    },
+    {
+      "id": "s083",
+      "text": "I can be able to face this day."
+    },
+    {
+      "id": "s084",
+      "text": "I can be grounded and sure."
+    },
+    {
+      "id": "s085",
+      "text": "I can be calm under pressure."
+    },
+    {
+      "id": "s086",
+      "text": "I can be capable of hard things."
+    },
+    {
+      "id": "s087",
+      "text": "I can be resilient."
+    },
+    {
+      "id": "s088",
+      "text": "I can be rooted like an old tree."
+    },
+    {
+      "id": "s089",
+      "text": "I can be ready for what comes."
+    },
+    {
+      "id": "s090",
+      "text": "I can be enough, exactly as I am."
+    },
+    {
+      "id": "s091",
+      "text": "I trust that I am strong and steady."
+    },
+    {
+      "id": "s092",
+      "text": "I trust that I am braver than I think."
+    },
+    {
+      "id": "s093",
+      "text": "I trust that I am able to face this day."
+    },
+    {
+      "id": "s094",
+      "text": "I trust that I am grounded and sure."
+    },
+    {
+      "id": "s095",
+      "text": "I trust that I am calm under pressure."
+    },
+    {
+      "id": "s096",
+      "text": "I trust that I am capable of hard things."
+    },
+    {
+      "id": "s097",
+      "text": "I trust that I am resilient."
+    },
+    {
+      "id": "s098",
+      "text": "I trust that I am rooted like an old tree."
+    },
+    {
+      "id": "s099",
+      "text": "I trust that I am ready for what comes."
+    },
+    {
+      "id": "s100",
+      "text": "I trust that I am enough, exactly as I am."
+    }
+  ],
+  "voices": {
+    "voice1": [
+      {
+        "id": "v001",
+        "text": "Breathe in slowly. I have overcome hard things before."
+      },
+      {
+        "id": "v002",
+        "text": "Breathe in slowly. Every breath steadies me."
+      },
+      {
+        "id": "v003",
+        "text": "Let your shoulders soften. I stand tall and breathe deeply."
+      },
+      {
+        "id": "v004",
+        "text": "Let your shoulders soften. I choose courage over comfort."
+      },
+      {
+        "id": "v005",
+        "text": "Close your eyes for a moment. Strength grows in me every day."
+      },
+      {
+        "id": "v006",
+        "text": "Feel your feet on the ground. I have overcome hard things before."
+      },
+      {
+        "id": "v007",
+        "text": "Feel your feet on the ground. Every breath steadies me."
+      },
+      {
+        "id": "v008",
+        "text": "Breathe out gently. I stand tall and breathe deeply."
+      },
+      {
+        "id": "v009",
+        "text": "Breathe out gently. I choose courage over comfort."
+      },
+      {
+        "id": "v010",
+        "text": "Rest here for a while. Strength grows in me every day."
+      },
+      {
+        "id": "v011",
+        "text": "Notice the rise of your chest. I have overcome hard things before."
+      },
+      {
+        "id": "v012",
+        "text": "Notice the rise of your chest. Every breath steadies me."
+      },
+      {
+        "id": "v013",
+        "text": "Let your jaw relax. I stand tall and breathe deeply."
+      },
+      {
+        "id": "v014",
+        "text": "Let your jaw relax. I choose courage over comfort."
+      },
+      {
+        "id": "v015",
+        "text": "Take a deep breath. Strength grows in me every day."
+      },
+      {
+        "id": "v016",
+        "text": "Feel the air around you. I have overcome hard things before."
+      },
+      {
+        "id": "v017",
+        "text": "Feel the air around you. Every breath steadies me."
+      },
+      {
+        "id": "v018",
+        "text": "Let your hands rest. I stand tall and breathe deeply."
+      },
+      {
+        "id": "v019",
+        "text": "Let your hands rest. I choose courage over comfort."
+      },
+      {
+        "id": "v020",
+        "text": "Stay with this breath. Strength grows in me every day."
+      },
+      {
+        "id": "v021",
+        "text": "Soften your forehead. I have overcome hard things before."
+      },
+      {
+        "id": "v022",
+        "text": "Soften your forehead. Every breath steadies me."
+      },
+      {
+        "id": "v023",
+        "text": "Let your breath slow down. I stand tall and breathe deeply."
+      },
+      {
+        "id": "v024",
+        "text": "Let your breath slow down. I choose courage over comfort."
+      },
+      {
+        "id": "v025",
+        "text": "Notice this quiet moment. Strength grows in me every day."
+      },
+      {
+        "id": "v026",
+        "text": "Relax your belly. I have overcome hard things before."
+      },
+      {
+        "id": "v027",
+        "text": "Relax your belly. Every breath steadies me."
+      },
+      {
+        "id": "v028",
+        "text": "Breathe in through your nose. I stand tall and breathe deeply."
+      },
+      {
+        "id": "v029",
+        "text": "Breathe in through your nose. I choose courage over comfort."
+      },
+      {
+        "id": "v030",
+        "text": "Let your eyes rest. Strength grows in me every day."
+      }
+    ],
+    "voice2": [
+      {
+        "id": "v001",
+        "text": "Breathe in slowly. My courage grows when I use it."
+      },
+      {
+        "id": "v002",
+        "text": "Breathe in slowly. I am stronger than yesterday."
+      },
+      {
+        "id": "v003",
+        "text": "Let your shoulders soften. Fear may visit, but it does not lead."
+      },
+      {
+        "id": "v004",
+        "text": "Let your shoulders soften. I rise, again and again."
+      },
+      {
+        "id": "v005",
+        "text": "Close your eyes for a moment. I keep going, one step at a time."
+      },
+      {
+        "id": "v006",
+        "text": "Feel your feet on the ground. My courage grows when I use it."
+      },
+      {
+        "id": "v007",
+        "text": "Feel your feet on the ground. I am stronger than yesterday."
+      },
+      {
+        "id": "v008",
+        "text": "Breathe out gently. Fear may visit, but it does not lead."
+      },
+      {
+        "id": "v009",
+        "text": "Breathe out gently. I rise, again and again."
+      },
+      {
+        "id": "v010",
+        "text": "Rest here for a while. I keep going, one step at a time."
+      },
+      {
+        "id": "v011",
+        "text": "Notice the rise of your chest. My courage grows when I use it."
+      },
+      {
+        "id": "v012",
+        "text": "Notice the rise of your chest. I am stronger than yesterday."
+      },
+      {
+        "id": "v013",
+        "text": "Let your jaw relax. Fear may visit, but it does not lead."
+      },
+      {
+        "id": "v014",
+        "text": "Let your jaw relax. I rise, again and again."
+      },
+      {
+        "id": "v015",
+        "text": "Take a deep breath. I keep going, one step at a time."
+      },
+      {
+        "id": "v016",
+        "text": "Feel the air around you. My courage grows when I use it."
+      },
+      {
+        "id": "v017",
+        "text": "Feel the air around you. I am stronger than yesterday."
+      },
+      {
+        "id": "v018",
+        "text": "Let your hands rest. Fear may visit, but it does not lead."
+      },
+      {
+        "id": "v019",
+        "text": "Let your hands rest. I rise, again and again."
+      },
+      {
+        "id": "v020",
+        "text": "Stay with this breath. I keep going, one step at a time."
+      },
+      {
+        "id": "v021",
+        "text": "Soften your forehead. My courage grows when I use it."
+      },
+      {
+        "id": "v022",
+        "text": "Soften your forehead. I am stronger than yesterday."
+      },
+      {
+        "id": "v023",
+        "text": "Let your breath slow down. Fear may visit, but it does not lead."
+      },
+      {
+        "id": "v024",
+        "text": "Let your breath slow down. I rise, again and again."
+      },
+      {
+        "id": "v025",
+        "text": "Notice this quiet moment. I keep going, one step at a time."
+      },
+      {
+        "id": "v026",
+        "text": "Relax your belly. My courage grows when I use it."
+      },
+      {
+        "id": "v027",
+        "text": "Relax your belly. I am stronger than yesterday."
+      },
+      {
+        "id": "v028",
+        "text": "Breathe in through your nose. Fear may visit, but it does not lead."
+      },
+      {
+        "id": "v029",
+        "text": "Breathe in through your nose. I rise, again and again."
+      },
+      {
+        "id": "v030",
+        "text": "Let your eyes rest. I keep going, one step at a time."
+      }
+    ],
+    "voice3": [
+      {
+        "id": "v001",
+        "text": "Breathe in slowly. I can do difficult things."
+      },
+      {
+        "id": "v002",
+        "text": "Breathe in slowly. I hold my ground with kindness."
+      },
+      {
+        "id": "v003",
+        "text": "Let your shoulders soften. I meet challenges with calm."
+      },
+      {
+        "id": "v004",
+        "text": "Let your shoulders soften. My strength is quiet and steady."
+      },
+      {
+        "id": "v005",
+        "text": "Close your eyes for a moment. I trust my own voice."
+      },
+      {
+        "id": "v006",
+        "text": "Feel your feet on the ground. I can do difficult things."
+      },
+      {
+        "id": "v007",
+        "text": "Feel your feet on the ground. I hold my ground with kindness."
+      },
+      {
+        "id": "v008",
+        "text": "Breathe out gently. I meet challenges with calm."
+      },
+      {
+        "id": "v009",
+        "text": "Breathe out gently. My strength is quiet and steady."
+      },
+      {
+        "id": "v010",
+        "text": "Rest here for a while. I trust my own voice."
+      },
+      {
+        "id": "v011",
+        "text": "Notice the rise of your chest. I can do difficult things."
+      },
+      {
+        "id": "v012",
+        "text": "Notice the rise of your chest. I hold my ground with kindness."
+      },
+      {
+        "id": "v013",
+        "text": "Let your jaw relax. I meet challenges with calm."
+      },
+      {
+        "id": "v014",
+        "text": "Let your jaw relax. My strength is quiet and steady."
+      },
+      {
+        "id": "v015",
+        "text": "Take a deep breath. I trust my own voice."
+      },
+      {
+        "id": "v016",
+        "text": "Feel the air around you. I can do difficult things."
+      },
+      {
+        "id": "v017",
+        "text": "Feel the air around you. I hold my ground with kindness."
+      },
+      {
+        "id": "v018",
+        "text": "Let your hands rest. I meet challenges with calm."
+      },
+      {
+        "id": "v019",
+        "text": "Let your hands rest. My strength is quiet and steady."
+      },
+      {
+        "id": "v020",
+        "text": "Stay with this breath. I trust my own voice."
+      },
+      {
+        "id": "v021",
+        "text": "Soften your forehead. I can do difficult things."
+      },
+      {
+        "id": "v022",
+        "text": "Soften your forehead. I hold my ground with kindness."
+      },
+      {
+        "id": "v023",
+        "text": "Let your breath slow down. I meet challenges with calm."
+      },
+      {
+        "id": "v024",
+        "text": "Let your breath slow down. My strength is quiet and steady."
+      },
+      {
+        "id": "v025",
+        "text": "Notice this quiet moment. I trust my own voice."
+      },
+      {
+        "id": "v026",
+        "text": "Relax your belly. I can do difficult things."
+      },
+      {
+        "id": "v027",
+        "text": "Relax your belly. I hold my ground with kindness."
+      },
+      {
+        "id": "v028",
+        "text": "Breathe in through your nose. I meet challenges with calm."
+      },
+      {
+        "id": "v029",
+        "text": "Breathe in through your nose. My strength is quiet and steady."
+      },
+      {
+        "id": "v030",
+        "text": "Let your eyes rest. I trust my own voice."
+      }
+    ],
+    "voice4": [
+      {
+        "id": "v001",
+        "text": "Breathe in slowly. I stand tall and breathe deeply."
+      },
+      {
+        "id": "v002",
+        "text": "Breathe in slowly. I choose courage over comfort."
+      },
+      {
+        "id": "v003",
+        "text": "Let your shoulders soften. Strength grows in me every day."
+      },
+      {
+        "id": "v004",
+        "text": "Close your eyes for a moment. I have overcome hard things before."
+      },
+      {
+        "id": "v005",
+        "text": "Close your eyes for a moment. Every breath steadies me."
+      },
+      {
+        "id": "v006",
+        "text": "Feel your feet on the ground. I stand tall and breathe deeply."
+      },
+      {
+        "id": "v007",
+        "text": "Feel your feet on the ground. I choose courage over comfort."
+      },
+      {
+        "id": "v008",
+        "text": "Breathe out gently. Strength grows in me every day."
+      },
+      {
+        "id": "v009",
+        "text": "Rest here for a while. I have overcome hard things before."
+      },
+      {
+        "id": "v010",
+        "text": "Rest here for a while. Every breath steadies me."
+      },
+      {
+        "id": "v011",
+        "text": "Notice the rise of your chest. I stand tall and breathe deeply."
+      },
+      {
+        "id": "v012",
+        "text": "Notice the rise of your chest. I choose courage over comfort."
+      },
+      {
+        "id": "v013",
+        "text": "Let your jaw relax. Strength grows in me every day."
+      },
+      {
+        "id": "v014",
+        "text": "Take a deep breath. I have overcome hard things before."
+      },
+      {
+        "id": "v015",
+        "text": "Take a deep breath. Every breath steadies me."
+      },
+      {
+        "id": "v016",
+        "text": "Feel the air around you. I stand tall and breathe deeply."
+      },
+      {
+        "id": "v017",
+        "text": "Feel the air around you. I choose courage over comfort."
+      },
+      {
+        "id": "v018",
+        "text": "Let your hands rest. Strength grows in me every day."
+      },
+      {
+        "id": "v019",
+        "text": "Stay with this breath. I have overcome hard things before."
+      },
+      {
+        "id": "v020",
+        "text": "Stay with this breath. Every breath steadies me."
+      },
+      {
+        "id": "v021",
+        "text": "Soften your forehead. I stand tall and breathe deeply."
+      },
+      {
+        "id": "v022",
+        "text": "Soften your forehead. I choose courage over comfort."
+      },
+      {
+        "id": "v023",
+        "text": "Let your breath slow down. Strength grows in me every day."
+      },
+      {
+        "id": "v024",
+        "text": "Notice this quiet moment. I have overcome hard things before."
+      },
+      {
+        "id": "v025",
+        "text": "Notice this quiet moment. Every breath steadies me."
+      },
+      {
+        "id": "v026",
+        "text": "Relax your belly. I stand tall and breathe deeply."
+      },
+      {
+        "id": "v027",
+        "text": "Relax your belly. I choose courage over comfort."
+      },
+      {
+        "id": "v028",
+        "text": "Breathe in through your nose. Strength grows in me every day."
+      },
+      {
+        "id": "v029",
+        "text": "Let your eyes rest. I have overcome hard things before."
+      },
+      {
+        "id": "v030",
+        "text": "Let your eyes rest. Every breath steadies me."
+      }
+    ],
+    "voice5": [
+      {
+        "id": "v001",
+        "text": "Breathe in slowly. Fear may visit, but it does not lead."
+      },
+      {
+        "id": "v002",
+        "text": "Breathe in slowly. I rise, again and again."
+      },
+      {
+        "id": "v003",
+        "text": "Let your shoulders soften. I keep going, one step at a time."
+      },
+      {
+        "id": "v004",
+        "text": "Close your eyes for a moment. My courage grows when I use it."
+      },
+      {
+        "id": "v005",
+        "text": "Close your eyes for a moment. I am stronger than yesterday."
+      },
+      {
+        "id": "v006",
+        "text": "Feel your feet on the ground. Fear may visit, but it does not lead."
+      },
+      {
+        "id": "v007",
+        "text": "Feel your feet on the ground. I rise, again and again."
+      },
+      {
+        "id": "v008",
+        "text": "Breathe out gently. I keep going, one step at a time."
+      },
+      {
+        "id": "v009",
+        "text": "Rest here for a while. My courage grows when I use it."
+      },
+      {
+        "id": "v010",
+        "text": "Rest here for a while. I am stronger than yesterday."
+      },
+      {
+        "id": "v011",
+        "text": "Notice the rise of your chest. Fear may visit, but it does not lead."
+      },
+      {
+        "id": "v012",
+        "text": "Notice the rise of your chest. I rise, again and again."
+      },
+      {
+        "id": "v013",
+        "text": "Let your jaw relax. I keep going, one step at a time."
+      },
+      {
+        "id": "v014",
+        "text": "Take a deep breath. My courage grows when I use it."
+      },
+      {
+        "id": "v015",
+        "text": "Take a deep breath. I am stronger than yesterday."
+      },
+      {
+        "id": "v016",
+        "text": "Feel the air around you. Fear may visit, but it does not lead."
+      },
+      {
+        "id": "v017",
+        "text": "Feel the air around you. I rise, again and again."
+      },
+      {
+        "id": "v018",
+        "text": "Let your hands rest. I keep going, one step at a time."
+      },
+      {
+        "id": "v019",
+        "text": "Stay with this breath. My courage grows when I use it."
+      },
+      {
+        "id": "v020",
+        "text": "Stay with this breath. I am stronger than yesterday."
+      },
+      {
+        "id": "v021",
+        "text": "Soften your forehead. Fear may visit, but it does not lead."
+      },
+      {
+        "id": "v022",
+        "text": "Soften your forehead. I rise, again and again."
+      },
+      {
+        "id": "v023",
+        "text": "Let your breath slow down. I keep going, one step at a time."
+      },
+      {
+        "id": "v024",
+        "text": "Notice this quiet moment. My courage grows when I use it."
+      },
+      {
+        "id": "v025",
+        "text": "Notice this quiet moment. I am stronger than yesterday."
+      },
+      {
+        "id": "v026",
+        "text": "Relax your belly. Fear may visit, but it does not lead."
+      },
+      {
+        "id": "v027",
+        "text": "Relax your belly. I rise, again and again."
+      },
+      {
+        "id": "v028",
+        "text": "Breathe in through your nose. I keep going, one step at a time."
+      },
+      {
+        "id": "v029",
+        "text": "Let your eyes rest. My courage grows when I use it."
+      },
+      {
+        "id": "v030",
+        "text": "Let your eyes rest. I am stronger than yesterday."
+      }
+    ],
+    "voice6": [
+      {
+        "id": "v001",
+        "text": "Breathe in slowly. I meet challenges with calm."
+      },
+      {
+        "id": "v002",
+        "text": "Breathe in slowly. My strength is quiet and steady."
+      },
+      {
+        "id": "v003",
+        "text": "Let your shoulders soften. I trust my own voice."
+      },
+      {
+        "id": "v004",
+        "text": "Close your eyes for a moment. I can do difficult things."
+      },
+      {
+        "id": "v005",
+        "text": "Close your eyes for a moment. I hold my ground with kindness."
+      },
+      {
+        "id": "v006",
+        "text": "Feel your feet on the ground. I meet challenges with calm."
+      },
+      {
+        "id": "v007",
+        "text": "Feel your feet on the ground. My strength is quiet and steady."
+      },
+      {
+        "id": "v008",
+        "text": "Breathe out gently. I trust my own voice."
+      },
+      {
+        "id": "v009",
+        "text": "Rest here for a while. I can do difficult things."
+      },
+      {
+        "id": "v010",
+        "text": "Rest here for a while. I hold my ground with kindness."
+      },
+      {
+        "id": "v011",
+        "text": "Notice the rise of your chest. I meet challenges with calm."
+      },
+      {
+        "id": "v012",
+        "text": "Notice the rise of your chest. My strength is quiet and steady."
+      },
+      {
+        "id": "v013",
+        "text": "Let your jaw relax. I trust my own voice."
+      },
+      {
+        "id": "v014",
+        "text": "Take a deep breath. I can do difficult things."
+      },
+      {
+        "id": "v015",
+        "text": "Take a deep breath. I hold my ground with kindness."
+      },
+      {
+        "id": "v016",
+        "text": "Feel the air around you. I meet challenges with calm."
+      },
+      {
+        "id": "v017",
+        "text": "Feel the air around you. My strength is quiet and steady."
+      },
+      {
+        "id": "v018",
+        "text": "Let your hands rest. I trust my own voice."
+      },
+      {
+        "id": "v019",
+        "text": "Stay with this breath. I can do difficult things."
+      },
+      {
+        "id": "v020",
+        "text": "Stay with this breath. I hold my ground with kindness."
+      },
+      {
+        "id": "v021",
+        "text": "Soften your forehead. I meet challenges with calm."
+      },
+      {
+        "id": "v022",
+        "text": "Soften your forehead. My strength is quiet and steady."
+      },
+      {
+        "id": "v023",
+        "text": "Let your breath slow down. I trust my own voice."
+      },
+      {
+        "id": "v024",
+        "text": "Notice this quiet moment. I can do difficult things."
+      },
+      {
+        "id": "v025",
+        "text": "Notice this quiet moment. I hold my ground with kindness."
+      },
+      {
+        "id": "v026",
+        "text": "Relax your belly. I meet challenges with calm."
+      },
+      {
+        "id": "v027",
+        "text": "Relax your belly. My strength is quiet and steady."
+      },
+      {
+        "id": "v028",
+        "text": "Breathe in through your nose. I trust my own voice."
+      },
+      {
+        "id": "v029",
+        "text": "Let your eyes rest. I can do difficult things."
+      },
+      {
+        "id": "v030",
+        "text": "Let your eyes rest. I hold my ground with kindness."
+      }
+    ],
+    "voice7": [
+      {
+        "id": "v001",
+        "text": "Breathe in slowly. Strength grows in me every day."
+      },
+      {
+        "id": "v002",
+        "text": "Let your shoulders soften. I have overcome hard things before."
+      },
+      {
+        "id": "v003",
+        "text": "Let your shoulders soften. Every breath steadies me."
+      },
+      {
+        "id": "v004",
+        "text": "Close your eyes for a moment. I stand tall and breathe deeply."
+      },
+      {
+        "id": "v005",
+        "text": "Close your eyes for a moment. I choose courage over comfort."
+      },
+      {
+        "id": "v006",
+        "text": "Feel your feet on the ground. Strength grows in me every day."
+      },
+      {
+        "id": "v007",
+        "text": "Breathe out gently. I have overcome hard things before."
+      },
+      {
+        "id": "v008",
+        "text": "Breathe out gently. Every breath steadies me."
+      },
+      {
+        "id": "v009",
+        "text": "Rest here for a while. I stand tall and breathe deeply."
+      },
+      {
+        "id": "v010",
+        "text": "Rest here for a while. I choose courage over comfort."
+      },
+      {
+        "id": "v011",
+        "text": "Notice the rise of your chest. Strength grows in me every day."
+      },
+      {
+        "id": "v012",
+        "text": "Let your jaw relax. I have overcome hard things before."
+      },
+      {
+        "id": "v013",
+        "text": "Let your jaw relax. Every breath steadies me."
+      },
+      {
+        "id": "v014",
+        "text": "Take a deep breath. I stand tall and breathe deeply."
+      },
+      {
+        "id": "v015",
+        "text": "Take a deep breath. I choose courage over comfort."
+      },
+      {
+        "id": "v016",
+        "text": "Feel the air around you. Strength grows in me every day."
+      },
+      {
+        "id": "v017",
+        "text": "Let your hands rest. I have overcome hard things before."
+      },
+      {
+        "id": "v018",
+        "text": "Let your hands rest. Every breath steadies me."
+      },
+      {
+        "id": "v019",
+        "text": "Stay with this breath. I stand tall and breathe deeply."
+      },
+      {
+        "id": "v020",
+        "text": "Stay with this breath. I choose courage over comfort."
+      },
+      {
+        "id": "v021",
+        "text": "Soften your forehead. Strength grows in me every day."
+      },
+      {
+        "id": "v022",
+        "text": "Let your breath slow down. I have overcome hard things before."
+      },
+      {
+        "id": "v023",
+        "text": "Let your breath slow down. Every breath steadies me."
+      },
+      {
+        "id": "v024",
+        "text": "Notice this quiet moment. I stand tall and breathe deeply."
+      },
+      {
+        "id": "v025",
+        "text": "Notice this quiet moment. I choose courage over comfort."
+      },
+      {
+        "id": "v026",
+        "text": "Relax your belly. Strength grows in me every day."
+      },
+      {
+        "id": "v027",
+        "text": "Breathe in through your nose. I have overcome hard things before."
+      },
+      {
+        "id": "v028",
+        "text": "Breathe in through your nose. Every breath steadies me."
+      },
+      {
+        "id": "v029",
+        "text": "Let your eyes rest. I stand tall and breathe deeply."
+      },
+      {
+        "id": "v030",
+        "text": "Let your eyes rest. I choose courage over comfort."
+      }
+    ],
+    "voice8": [
+      {
+        "id": "v001",
+        "text": "Breathe in slowly. I keep going, one step at a time."
+      },
+      {
+        "id": "v002",
+        "text": "Let your shoulders soften. My courage grows when I use it."
+      },
+      {
+        "id": "v003",
+        "text": "Let your shoulders soften. I am stronger than yesterday."
+      },
+      {
+        "id": "v004",
+        "text": "Close your eyes for a moment. Fear may visit, but it does not lead."
+      },
+      {
+        "id": "v005",
+        "text": "Close your eyes for a moment. I rise, again and again."
+      },
+      {
+        "id": "v006",
+        "text": "Feel your feet on the ground. I keep going, one step at a time."
+      },
+      {
+        "id": "v007",
+        "text": "Breathe out gently. My courage grows when I use it."
+      },
+      {
+        "id": "v008",
+        "text": "Breathe out gently. I am stronger than yesterday."
+      },
+      {
+        "id": "v009",
+        "text": "Rest here for a while. Fear may visit, but it does not lead."
+      },
+      {
+        "id": "v010",
+        "text": "Rest here for a while. I rise, again and again."
+      },
+      {
+        "id": "v011",
+        "text": "Notice the rise of your chest. I keep going, one step at a time."
+      },
+      {
+        "id": "v012",
+        "text": "Let your jaw relax. My courage grows when I use it."
+      },
+      {
+        "id": "v013",
+        "text": "Let your jaw relax. I am stronger than yesterday."
+      },
+      {
+        "id": "v014",
+        "text": "Take a deep breath. Fear may visit, but it does not lead."
+      },
+      {
+        "id": "v015",
+        "text": "Take a deep breath. I rise, again and again."
+      },
+      {
+        "id": "v016",
+        "text": "Feel the air around you. I keep going, one step at a time."
+      },
+      {
+        "id": "v017",
+        "text": "Let your hands rest. My courage grows when I use it."
+      },
+      {
+        "id": "v018",
+        "text": "Let your hands rest. I am stronger than yesterday."
+      },
+      {
+        "id": "v019",
+        "text": "Stay with this breath. Fear may visit, but it does not lead."
+      },
+      {
+        "id": "v020",
+        "text": "Stay with this breath. I rise, again and again."
+      },
+      {
+        "id": "v021",
+        "text": "Soften your forehead. I keep going, one step at a time."
+      },
+      {
+        "id": "v022",
+        "text": "Let your breath slow down. My courage grows when I use it."
+      },
+      {
+        "id": "v023",
+        "text": "Let your breath slow down. I am stronger than yesterday."
+      },
+      {
+        "id": "v024",
+        "text": "Notice this quiet moment. Fear may visit, but it does not lead."
+      },
+      {
+        "id": "v025",
+        "text": "Notice this quiet moment. I rise, again and again."
+      },
+      {
+        "id": "v026",
+        "text": "Relax your belly. I keep going, one step at a time."
+      },
+      {
+        "id": "v027",
+        "text": "Breathe in through your nose. My courage grows when I use it."
+      },
+      {
+        "id": "v028",
+        "text": "Breathe in through your nose. I am stronger than yesterday."
+      },
+      {
+        "id": "v029",
+        "text": "Let your eyes rest. Fear may visit, but it does not lead."
+      },
+      {
+        "id": "v030",
+        "text": "Let your eyes rest. I rise, again and again."
+      }
+    ],
+    "voice9": [
+      {
+        "id": "v001",
+        "text": "Breathe in slowly. I trust my own voice."
+      },
+      {
+        "id": "v002",
+        "text": "Let your shoulders soften. I can do difficult things."
+      },
+      {
+        "id": "v003",
+        "text": "Let your shoulders soften. I hold my ground with kindness."
+      },
+      {
+        "id": "v004",
+        "text": "Close your eyes for a moment. I meet challenges with calm."
+      },
+      {
+        "id": "v005",
+        "text": "Close your eyes for a moment. My strength is quiet and steady."
+      },
+      {
+        "id": "v006",
+        "text": "Feel your feet on the ground. I trust my own voice."
+      },
+      {
+        "id": "v007",
+        "text": "Breathe out gently. I can do difficult things."
+      },
+      {
+        "id": "v008",
+        "text": "Breathe out gently. I hold my ground with kindness."
+      },
+      {
+        "id": "v009",
+        "text": "Rest here for a while. I meet challenges with calm."
+      },
+      {
+        "id": "v010",
+        "text": "Rest here for a while. My strength is quiet and steady."
+      },
+      {
+        "id": "v011",
+        "text": "Notice the rise of your chest. I trust my own voice."
+      },
+      {
+        "id": "v012",
+        "text": "Let your jaw relax. I can do difficult things."
+      },
+      {
+        "id": "v013",
+        "text": "Let your jaw relax. I hold my ground with kindness."
+      },
+      {
+        "id": "v014",
+        "text": "Take a deep breath. I meet challenges with calm."
+      },
+      {
+        "id": "v015",
+        "text": "Take a deep breath. My strength is quiet and steady."
+      },
+      {
+        "id": "v016",
+        "text": "Feel the air around you. I trust my own voice."
+      },
+      {
+        "id": "v017",
+        "text": "Let your hands rest. I can do difficult things."
+      },
+      {
+        "id": "v018",
+        "text": "Let your hands rest. I hold my ground with kindness."
+      },
+      {
+        "id": "v019",
+        "text": "Stay with this breath. I meet challenges with calm."
+      },
+      {
+        "id": "v020",
+        "text": "Stay with this breath. My strength is quiet and steady."
+      },
+      {
+        "id": "v021",
+        "text": "Soften your forehead. I trust my own voice."
+      },
+      {
+        "id": "v022",
+        "text": "Let your breath slow down. I can do difficult things."
+      },
+      {
+        "id": "v023",
+        "text": "Let your breath slow down. I hold my ground with kindness."
+      },
+      {
+        "id": "v024",
+        "text": "Notice this quiet moment. I meet challenges with calm."
+      },
+      {
+        "id": "v025",
+        "text": "Notice this quiet moment. My strength is quiet and steady."
+      },
+      {
+        "id": "v026",
+        "text": "Relax your belly. I trust my own voice."
+      },
+      {
+        "id": "v027",
+        "text": "Breathe in through your nose. I can do difficult things."
+      },
+      {
+        "id": "v028",
+        "text": "Breathe in through your nose. I hold my ground with kindness."
+      },
+      {
+        "id": "v029",
+        "text": "Let your eyes rest. I meet challenges with calm."
+      },
+      {
+        "id": "v030",
+        "text": "Let your eyes rest. My strength is quiet and steady."
+      }
+    ]
+  }
+}

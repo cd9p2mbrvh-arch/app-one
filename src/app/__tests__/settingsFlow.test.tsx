@@ -63,17 +63,3 @@ describe('About', () => {
     expect(screen.queryByRole('button', { name: 'Contact support' })).toBeNull();
   });
 });
-
-describe('Health theme note', () => {
-  it('appears only while the Health theme is selected', async () => {
-    await renderRouter(appRoutes, { wrapper: themeWrapper(), initialUrl: '/home' });
-    await screen.findByRole('tab', { name: 'Theme' });
-    expect(screen.queryByTestId('health-theme-note')).toBeNull();
-
-    await press('Health');
-    expect(screen.getByTestId('health-theme-note')).toHaveTextContent(/not medical advice/);
-
-    await press('Peace of Mind');
-    expect(screen.queryByTestId('health-theme-note')).toBeNull();
-  });
-});

@@ -371,9 +371,7 @@ describe('Progress and history', () => {
     await screen.findByRole('tab', { name: 'Theme' });
     await press(/Your progress and history/);
 
-    await press(
-      /^Play again: Peace of Mind, Narrator 8, Music 2, 30 minutes\. Narrator is locked now/,
-    );
+    await press(/^Play again: Peace, Narrator 8, Music 2, 30 minutes\. Narrator is locked now/);
     await wait(800);
 
     expect(screen).toHavePathname('/home');

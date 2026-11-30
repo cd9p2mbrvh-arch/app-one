@@ -131,10 +131,19 @@ describe('theme-fixed narrator and music', () => {
 });
 
 describe('theme colours', () => {
-  it('gives every theme its own light accent colour', () => {
+  it('gives every theme its own calm colour and a short line', () => {
     const accents = THEMES.map((t) => t.accent);
     expect(accents.every((a) => typeof a === 'string')).toBe(true);
     expect(new Set(accents).size).toBe(THEMES.length);
-    for (const a of accents) expect(relativeLuminance(a!)).toBeGreaterThan(0.4);
+    // Muted mid-tones: white line icons stay visible, never too dark or too pale.
+    for (const a of accents) {
+      expect(relativeLuminance(a!)).toBeGreaterThan(0.15);
+      expect(relativeLuminance(a!)).toBeLessThan(0.5);
+    }
+    expect(THEMES.every((t) => !!t.tagline)).toBe(true);
+  });
+
+  it('has the four themes in wheel order', () => {
+    expect(THEMES.map((t) => t.label)).toEqual(['Abundance', 'Strength', 'Peace', 'Gratitude']);
   });
 });

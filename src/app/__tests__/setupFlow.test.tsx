@@ -69,14 +69,30 @@ describe('Main screen', () => {
     expect(screen.getByRole('tab', { name: 'Narrator' })).toBeTruthy();
   });
 
-  it('shows themes as squares and selects one', async () => {
+  it('shows the four themes on a colour wheel and selects one', async () => {
     await open();
+    for (const name of ['Abundance', 'Strength', 'Peace', 'Gratitude']) {
+      expect(screen.getByRole('button', { name })).toBeTruthy();
+    }
     expect(screen.getByRole('button', { name: 'Abundance' })).toBeSelected();
+    expect(screen.getByTestId('theme-wheel-name')).toHaveTextContent('Abundance');
 
-    await press('Peace of Mind');
-    expect(screen.getByRole('button', { name: 'Peace of Mind' })).toBeSelected();
+    await press('Peace');
+    expect(screen.getByRole('button', { name: 'Peace' })).toBeSelected();
     expect(screen.getByRole('button', { name: 'Abundance' })).not.toBeSelected();
+    expect(screen.getByTestId('theme-wheel-name')).toHaveTextContent('Peace');
     expect(useSessionSetup.getState().theme).toBe('peace');
+  });
+
+  it('also picks a theme when its part of the wheel is tapped', async () => {
+    await open();
+    const wheel = screen.getByTestId('theme-wheel');
+    const size = wheel.props.style.width;
+    // Bottom right quarter = the second theme, Strength.
+    await fireEvent(wheel, 'responderRelease', {
+      nativeEvent: { locationX: size * 0.8, locationY: size * 0.8 },
+    });
+    expect(useSessionSetup.getState().theme).toBe('strength');
   });
 
   it('chooses a narrator, spotlights them and plays their sample', async () => {
@@ -358,7 +374,7 @@ describe('Main screen', () => {
       await act(() => jest.advanceTimersByTime(500));
 
       await press('Theme', 'tab');
-      await press('Peace of Mind');
+      await press('Peace');
       await press('Narrator', 'tab');
       expect(screen.getByRole('button', { name: 'Narrator 2' })).toBeSelected();
     });

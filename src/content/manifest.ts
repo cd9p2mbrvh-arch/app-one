@@ -38,8 +38,10 @@ export const PAID_PRICE_LABEL = '$1';
  */
 export type Theme = CatalogItem & {
   fixed?: { voice?: string; music?: string };
-  /** Light colour of the theme's glossy icon tile (falls back to the look's primary). */
+  /** The theme's own calm colour on the theme wheel (falls back to the look's primary). */
   accent?: string;
+  /** A short line shown under the theme's name. */
+  tagline?: string;
 };
 
 export const THEMES: Theme[] = [
@@ -48,11 +50,33 @@ export const THEMES: Theme[] = [
     label: 'Abundance',
     icon: 'sparkles-outline',
     unlockLevel: 1,
-    accent: '#E5BE62',
+    accent: '#C4A15E',
+    tagline: 'Welcome what flows to you',
   },
-  { id: 'peace', label: 'Peace of Mind', icon: 'cloud-outline', unlockLevel: 1, accent: '#8EBCE6' },
-  { id: 'health', label: 'Health', icon: 'leaf-outline', unlockLevel: 1, accent: '#93C98C' },
-  { id: 'gratitude', label: 'Gratitude', icon: 'heart-outline', unlockLevel: 1, accent: '#E99DB1' },
+  {
+    id: 'strength',
+    label: 'Strength',
+    icon: 'flame-outline',
+    unlockLevel: 1,
+    accent: '#C27A62',
+    tagline: 'Find your inner strength',
+  },
+  {
+    id: 'peace',
+    label: 'Peace',
+    icon: 'cloud-outline',
+    unlockLevel: 1,
+    accent: '#7C9EBE',
+    tagline: 'Settle into calm',
+  },
+  {
+    id: 'gratitude',
+    label: 'Gratitude',
+    icon: 'heart-outline',
+    unlockLevel: 1,
+    accent: '#BF8495',
+    tagline: 'Notice what is good',
+  },
 ];
 
 /**
